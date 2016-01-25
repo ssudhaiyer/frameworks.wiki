@@ -26,7 +26,7 @@ State machine also makes it easy to visualize the problem in terms of a state gr
 <br />
 <h3 style="text-align: left;">
 Components of FSM (Finite State Machine) framework&nbsp;</h3>
-The core components of the FSM framework are the state engine and the framework base classes. The framework base classes provide an abstraction to define the state,&nbsp; transitions, the state model, and the state aware Instance. The following class diagram describes the entities and shows the relationship between them.<br />
+The core components of the FSM framework are the state engine and the framework base classes. The framework base classes provide an abstraction to define state, transitions, state model, and state aware Instance. The following class diagram describes the entities and shows the relationship between them.<br />
 <br />
 <div class="separator" style="clear: both; text-align: center;">
 <a href="http://3.bp.blogspot.com/-0t4hHI7aEwk/VqGuKrtOOJI/AAAAAAAAAmQ/CFk-MAPl7Qk/s1600/order%2Bmanagement.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="474" src="http://3.bp.blogspot.com/-0t4hHI7aEwk/VqGuKrtOOJI/AAAAAAAAAmQ/CFk-MAPl7Qk/s640/order%2Bmanagement.png" width="640" /></a></div>
