@@ -41,8 +41,10 @@ Transitions are configured in spring xml files.&nbsp; A transition object has a 
 A state model comprises of States and Transitions.<br />
 <br />
 Any object that needs state management like order needs to inherit from StateAware interface. The StateAware interface supplements the order with state history and details. The engine uses the information in the state aware order to flow it through the state model. <br />
+<br />
 
 The state model and transitions are defined as spring beans. A sample spring xml file 'spring-config-framework.xml' is provided as a part of test case. The XML can be easily converted to spring java based configuration as well.<br/>
+<br />
 
 In conclusion, state machines are really useful pattern when we have several statues to manage. It keeps the code clean and is also easy to maintain. 
 <div class="separator" style="clear: both; text-align: center;">
