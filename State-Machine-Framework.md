@@ -16,7 +16,7 @@ An entity like order can be in several different states during its life cycle. T
 <a href="https://www.blogger.com/blogger.g?blogID=168944303074085817" imageanchor="1" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"></a><br />
 <br />
 <br />
-Fig -1 above shows a <b>state model</b> ( graph of connected states) capturing some of the <b>states</b> an order management system. The blue line between the states indicate<b>&nbsp;transitions</b>, and each of the transition have&nbsp;<b>guard&nbsp;conditions&nbsp;</b>that need to be evaluated to true for the transition to take place.<br />
+Fig -1 above shows a <b>state model</b> ( graph of connected states) capturing some of the <b>states</b> in order management system. The blue line between the states indicate<b>&nbsp;transitions</b>, and each of the transition have&nbsp;<b>guard&nbsp;conditions&nbsp;</b>that need to be evaluated to true for the transition to take place.<br />
 <br />
 Every state of the order is derived from several transaction status flags. The events or messages an order can accept is determined by the state an order is at the time of the event . For instance, an order can be refunded only if it was settled. An order can only be settled if it was fulfilled. Some orders can be back-ordered and depends on inventory being available to fulfill. At every step along the way, we have several transaction statues to consider and several events that can happen. A combination of all these determine the state of an order. So, it becomes important to capture&nbsp; 'State' as a separate entity and a state machine allows us to automate the state flow. <br />
 <br />
