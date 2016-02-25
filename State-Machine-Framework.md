@@ -46,7 +46,7 @@ Any object that needs state management like order needs to inherit from StateAwa
 The state model and transitions are defined as spring beans. A sample spring xml file 'spring-config-framework.xml' is provided as a part of test case. The XML can be easily converted to spring java based configuration as well.<br/>
 <br />
 
-In conclusion, state machines are really useful pattern when we have several statues to manage. It keeps the code clean and is also easy to maintain. 
+In conclusion, state machines are really useful pattern when we have several statuses to manage. It keeps the code clean and is also easy to maintain. 
 <div class="separator" style="clear: both; text-align: center;">
 <br /></div>
 <div class="separator" style="clear: both; text-align: center;">
